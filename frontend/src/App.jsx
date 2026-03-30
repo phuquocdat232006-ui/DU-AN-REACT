@@ -6,7 +6,7 @@ function App() {
   const [input, setInput] = useState("");
 
   // Nhớ thay link này bằng link Render của Đạt sau khi deploy backend nhé!
-  const API_URL = "https://backend-my-app-zy2y.onrender.com/api/tasks";
+const API_URL = "https://backend-cua-dat.onrender.com/api/tasks";
 
   const fetchTasks = async () => {
     try {
